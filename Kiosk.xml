@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<AssignedAccessConfiguration
+    xmlns="http://schemas.microsoft.com/AssignedAccess/2017/config"
+    xmlns:rs5="http://schemas.microsoft.com/AssignedAccess/201810/config"
+    xmlns:win11="http://schemas.microsoft.com/AssignedAccess/2022/config">
+    <Profiles>
+        <Profile Id="{9A2A490F-10F6-4764-974A-53B19E722C23}">
+            <AllAppsList>
+                <AllowedApps>
+                    <App AppUserModelId="Microsoft.WindowsNotepad_8wekyb3d8bbwe!App"/>
+                </AllowedApps>
+            </AllAppsList>
+            <win11:StartPins>
+                <![CDATA[
+                    { "pinnedList":[
+                        {"packagedAppId": "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App"}
+                    ] }
+                    ]]>
+            </win11:StartPins>
+            <Taskbar ShowTaskbar="true"/>
+        </Profile>
+    </Profiles>
+    <Configs>
+        <Config>
+            <AutoLogonAccount/>
+            <DefaultProfile Id="{9A2A490F-10F6-4764-974A-53B19E722C23}"/>
+        </Config>
+    </Configs>
+</AssignedAccessConfiguration>
